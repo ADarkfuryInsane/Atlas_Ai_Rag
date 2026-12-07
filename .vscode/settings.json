@@ -1,6 +1,6 @@
 {
-    "python-envs.defaultEnvManager": "ms-python.python:conda",
-    "python-envs.defaultPackageManager": "ms-python.python:conda",
+    "python-envs.defaultEnvManager": "ms-python.python:system",
+    "python-envs.defaultPackageManager": "ms-python.python:pip",
     "sqltools.connections": [
         {
             "pgOptions": {
@@ -10,12 +10,13 @@
             },
             "ssh": "Disabled",
             "previewLimit": 50,
-            "server": "dpg-dbhnqjbbc2fs73eveblg-a.oregon-postgres.render.com",
+            "server": "dpg-dbtct4uc6qcc738rcvsg-a.oregon-postgres.render.com",
             "port": 5432,
             "driver": "PostgreSQL",
-            "name": "Render PostgreSQL",
-            "database": "atlas_ai_xgsw",
-            "username": "atlas_user"
+            "name": "Render Postgresql",
+            "username": "atlasuser",
+            "database": "atlasbase"
         }
-    ]
+    ],
+    "python.terminal.useEnvFile": true
 }
